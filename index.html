@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nandhini K — Computer Science student, aspiring software developer." />
+  <title>Nandhini K | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">NK<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Hi, I'm <span>Nandhini K.</span><br>Building my future<br>in technology.</h1>
+        <p class="hero-text">I'm a B.E. Computer Science student interested in software development, Python and AI/ML. I enjoy learning by building practical projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 Tamil Nadu, India</span><span>✦ Open to internship opportunities</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials card">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="initial-card"><span class="card-label">PORTFOLIO / 2026</span><strong>NK</strong><span class="card-caption">Curious mind.<br>Continuous learner.</span></div>
+        <div class="floating-chip chip-top">HTML · CSS · JS</div>
+        <div class="floating-chip chip-bottom">Learning • Building • Growing</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about me</h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I'm an undergraduate Computer Science student developing my technical foundation and exploring how technology can solve real-world problems.</p>
+        <div class="about-detail">
+          <p>My current learning interests include programming, data handling and machine learning. I value clear problem-solving, consistency and learning through hands-on practice.</p>
+          <div class="info-pills"><span>B.E. Computer Science</span><span>Undergraduate</span><span>India</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & technologies</h2><p class="section-subtitle">A growing toolkit — I’ll keep adding as I learn and practise.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Programming</h3><p>Python · Java</p><small>Learning and practising</small></article>
+        <article class="skill-card"><span class="skill-icon">▧</span><h3>Web basics</h3><p>HTML · CSS · JavaScript</p><small>Building this portfolio</small></article>
+        <article class="skill-card"><span class="skill-icon">◈</span><h3>Data & AI/ML</h3><p>Machine Learning · Data visualisation</p><small>Project-based learning</small></article>
+        <article class="skill-card"><span class="skill-icon">⌁</span><h3>Tools</h3><p>VS Code · GitHub</p><small>Add only tools you use</small></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects</h2><p class="section-subtitle">A snapshot of work I have explored and built.</p></div>
+      <article class="project-card">
+        <div class="project-visual"><div class="chart-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="chart-title">IRIS DATA EXPLORER</div><div class="bars"><b style="height:42%"></b><b style="height:72%"></b><b style="height:55%"></b><b style="height:88%"></b><b style="height:64%"></b><b style="height:96%"></b></div><div class="chart-legend"><span>Setosa</span><span>Versicolor</span><span>Virginica</span></div></div></div>
+        <div class="project-info"><p class="project-type">MACHINE LEARNING · PYTHON</p><h3>Iris Flower Classification</h3><p>A machine-learning project using the Iris dataset and K-Nearest Neighbors (KNN) to classify flower species from input features. The project includes data exploration, visualisations and a prediction interface.</p><div class="tags"><span>Python</span><span>KNN</span><span>Data visualisation</span></div><div class="project-links"><a href="#contact">Ask me about this project ↗</a></div></div>
+      </article>
+      <p class="note">Tip: Add a GitHub repository or live demo link to this project card when you are ready to share it publicly.</p>
+    </section>
+
+    <section class="section container" id="experience">
+      <div class="section-heading"><p class="eyebrow">04 / JOURNEY</p><h2>Experience & learning</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-marker"></span><div><p class="project-type">INTERNSHIP</p><h3>AI / ML Internship</h3><p>Include the organisation name, dates, tasks and key learning outcomes from your actual internship certificate or records before publishing.</p><span class="timeline-date">Details to be added</span></div></div>
+        <div class="timeline-item"><span class="timeline-marker"></span><div><p class="project-type">EDUCATION</p><h3>B.E. — Computer Science and Engineering</h3><p>Undergraduate studies with a focus on computer science fundamentals and practical projects.</p><span class="timeline-date">Currently pursuing</span></div></div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">05 / CONTACT</p><h2>Let's connect.</h2>
+        <p>I'm interested in learning opportunities, internships and projects where I can grow my skills.</p>
+        <div class="contact-actions">
+          <a class="button primary" id="emailLink" href="mailto:your.email@example.com">Email me ↗</a>
+          <a class="button secondary" id="linkedinLink" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a class="button secondary" id="githubLink" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+        <p class="contact-hint">Update the email, LinkedIn and GitHub links in <code>script.js</code> before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">NK<span>.</span></a><p>Designed & built by Nandhini K · <span id="year"></span></p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
